@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#6489e7"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EXAMEN DIVISAS"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ingresa la cantidad en pesos"
+        android:textColor="#000000" />
+
+    <EditText
+        android:id="@+id/etPesos"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="MXN"
+        android:inputType="numberDecimal"
+        android:textAlignment="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="En dolares son..."
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/etDolares"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="DLLS"
+        android:focusable="false"
+        android:textAlignment="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="En euros son..."
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/etEuros"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="EUR"
+        android:focusable="false"
+        android:textAlignment="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="En libras son..."
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/etLibras"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="LIB"
+        android:focusable="false"
+        android:textAlignment="center" />
+
+    <Button
+        android:id="@+id/btnConvertir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CONVERTIR"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#6f5ba6" />
+
+</LinearLayout>
